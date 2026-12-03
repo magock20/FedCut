@@ -4,7 +4,7 @@
 
 ## Скачать и запустить
 
-1. Скачайте [FedCut для Windows x64 (ZIP)](https://github.com/magock20/FedCut/releases/latest/download/FedCut-Windows-x64.zip).
+1. Скачайте [FedCut для Windows x64 (ZIP)](https://github.com/magock20/FedCut-downloads/releases/latest/download/FedCut-Windows-x64.zip).
 2. Распакуйте архив целиком в любую папку.
 3. Откройте **FedCut.exe** из распакованной папки. Для просмотра и экспорта используются библиотеки из архива.
 
