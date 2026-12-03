@@ -24,7 +24,9 @@ sealed class Player : IDisposable {
     public void Play(string path,IntPtr window,double start,double end,int volume){
         Stop();
         if(instance==IntPtr.Zero){
-            var vlc=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles),"VideoLAN","VLC");
+            var vlc=Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"vlc");
+            if(!File.Exists(Path.Combine(vlc,"libvlc.dll")))
+                vlc=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles),"VideoLAN","VLC");
             if(!File.Exists(Path.Combine(vlc,"libvlc.dll")))throw new Exception(Ui.T("Install VLC 3 for Windows x64 to play videos."));
             SetDllDirectory(vlc);instance=libvlc_new(0,IntPtr.Zero);
             if(instance==IntPtr.Zero)throw new Exception(Ui.T("Could not start VLC."));
